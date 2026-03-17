@@ -27,10 +27,13 @@ def _post_url(url: str, payload: dict[str, Any], timeout: int = 10) -> None:
         logger.warning("Webhook POST to %s failed: %s", url, e)
 
 
-def notify_cure_finding(cure: str, confidence: float, source: str = "general", meta: dict[str, Any] | None = None) -> None:
+def notify_cure_finding(
+    cure: str, confidence: float, source: str = "general", meta: dict[str, Any] | None = None
+) -> None:
     """POST CURE_FINDING payload to all configured webhook URLs (fire-and-forget)."""
     try:
         from ..settings import get_settings
+
         settings = get_settings()
         urls = getattr(settings.notifications, "cure_finding_webhook_urls", None) or []
     except Exception as e:

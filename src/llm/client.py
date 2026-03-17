@@ -130,9 +130,9 @@ class LLMRateLimiter:
     """Process-wide concurrency + per-minute rate limiter with priority support."""
 
     # Priority levels (lower = higher priority = served first)
-    PRIORITY_CORE = 0       # simulation verify/improve/cure/ideas
-    PRIORITY_NORMAL = 1     # aggregation, search
-    PRIORITY_LOW = 2        # decide_new_agents, synthetic_design, summarisation
+    PRIORITY_CORE = 0  # simulation verify/improve/cure/ideas
+    PRIORITY_NORMAL = 1  # aggregation, search
+    PRIORITY_LOW = 2  # decide_new_agents, synthetic_design, summarisation
 
     def __init__(self, max_concurrent: int = 5, max_per_minute: int = 30):
         self._semaphore = threading.Semaphore(max_concurrent)
@@ -379,6 +379,7 @@ def _infer_expect_json(expect_json: bool | None, task_name: str, system: str | N
     combined = f"{system or ''}\n{prompt}".lower()
     return "return json" in combined or "only valid json" in combined or "output only valid json" in combined
 
+
 _JSON_FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.DOTALL | re.IGNORECASE)
 
 
@@ -581,16 +582,16 @@ class LLMClient:
         self._rate_limiter = get_global_rate_limiter(max_concurrent_calls, max_calls_per_minute)
 
     def complete(
-            self,
-            prompt: str,
-            system: str | None = None,
-            max_tokens: int = 2048,
-            temperature: float | None = None,
-            task_name: str = "unknown",
-            simulation_id: str = "unknown",
-            disease: str = "unknown",
-            expect_json: bool | None = None,
-            **_ignored: Any,
+        self,
+        prompt: str,
+        system: str | None = None,
+        max_tokens: int = 2048,
+        temperature: float | None = None,
+        task_name: str = "unknown",
+        simulation_id: str = "unknown",
+        disease: str = "unknown",
+        expect_json: bool | None = None,
+        **_ignored: Any,
     ) -> str:
         """Send prompt to LLM with caching, circuit breaker, rate limiting, and 3-stage JSON fallback."""
         expect_json = _infer_expect_json(expect_json, task_name, system, prompt)
@@ -602,12 +603,15 @@ class LLMClient:
             if cached:
                 logger.debug("LLM cache hit: %s/%s", task_name, simulation_id)
                 from ..utils.prometheus_metrics import increment_llm_cache_hit
+
                 increment_llm_cache_hit()
                 return cached
             from ..utils.prometheus_metrics import increment_llm_cache_miss
+
             increment_llm_cache_miss()
 
         from ..utils.prometheus_metrics import increment_llm_calls
+
         increment_llm_calls()
 
         temp = temperature if temperature is not None else self.temperature
@@ -624,7 +628,9 @@ class LLMClient:
             raise LLMError(f"Rate limiter timeout (task={task_name})")
 
         try:
-            result = self._call_with_circuit_breaker(prompt, system, max_tokens, temp, expect_json, schema, task_name, simulation_id)
+            result = self._call_with_circuit_breaker(
+                prompt, system, max_tokens, temp, expect_json, schema, task_name, simulation_id
+            )
         except Exception as e:
             # On total API failure, return safe default for JSON tasks instead of crashing
             if expect_json:
@@ -632,7 +638,9 @@ class LLMClient:
                 if safe:
                     logger.warning(
                         "LLM call failed for task=%s sim=%s (%s); returning safe default",
-                        task_name, simulation_id, e,
+                        task_name,
+                        simulation_id,
+                        e,
                     )
                     return safe
             raise
@@ -662,8 +670,14 @@ class LLMClient:
                         raise LLMError("Rate limiter timeout on Stage 2 retry")
                     try:
                         retry_result = self._call_with_circuit_breaker(
-                            prompt, tightened_system, max_tokens, 0.1,
-                            True, schema, task_name, simulation_id,
+                            prompt,
+                            tightened_system,
+                            max_tokens,
+                            0.1,
+                            True,
+                            schema,
+                            task_name,
+                            simulation_id,
                         )
                     finally:
                         self._rate_limiter.release()
@@ -680,19 +694,23 @@ class LLMClient:
                             schema_hint = f"\nRequired schema: {json.dumps(schema)}"
                         repair_system = (
                             "You are a JSON repair bot. Return ONLY valid JSON. "
-                            "No markdown. No explanations. Keep values concise."
-                            + schema_hint
+                            "No markdown. No explanations. Keep values concise." + schema_hint
                         )
                         repair_prompt = (
-                            "Fix the following invalid JSON so that it becomes valid JSON.\n\n"
-                            "INVALID_JSON:\n" + blob
+                            "Fix the following invalid JSON so that it becomes valid JSON.\n\nINVALID_JSON:\n" + blob
                         )
                         if not self._rate_limiter.acquire(priority=LLMRateLimiter.PRIORITY_CORE, timeout=60.0):
                             raise LLMError("Rate limiter timeout on Stage 3 repair")
                         try:
                             repaired = self._call_with_circuit_breaker(
-                                repair_prompt, repair_system, max_tokens, 0.1,
-                                True, schema, task_name, simulation_id,
+                                repair_prompt,
+                                repair_system,
+                                max_tokens,
+                                0.1,
+                                True,
+                                schema,
+                                task_name,
+                                simulation_id,
                             )
                         finally:
                             self._rate_limiter.release()
@@ -701,47 +719,64 @@ class LLMClient:
                         _log_raw_failure(task_name, simulation_id, raw_result, f"Stage3: {stage3_err}")
                         logger.warning(
                             "All 3 JSON parse stages failed for task=%s sim=%s; using safe default",
-                            task_name, simulation_id,
+                            task_name,
+                            simulation_id,
                         )
                         safe = _safe_default_for_task(task_name)
                         if safe:
                             result = safe
                         else:
-                            raise LLMError(
-                                f"JSON parse failed after 3 stages (task={task_name})"
-                            ) from stage3_err
+                            raise LLMError(f"JSON parse failed after 3 stages (task={task_name})") from stage3_err
 
         if self.cache and result:
             self.cache.set(task_name, simulation_id, disease, cache_key_prompt, result)
         return result
 
     def _call_with_circuit_breaker(
-        self, prompt: str, system: str | None, max_tokens: int,
-        temp: float, expect_json: bool, schema: dict[str, Any] | None,
-        task_name: str, simulation_id: str,
+        self,
+        prompt: str,
+        system: str | None,
+        max_tokens: int,
+        temp: float,
+        expect_json: bool,
+        schema: dict[str, Any] | None,
+        task_name: str,
+        simulation_id: str,
     ) -> str:
         """Route through circuit breaker if configured, otherwise call directly."""
         try:
             if self.circuit_breaker_registry:
-                return str(self.circuit_breaker_registry.call(
-                    f"llm_{self.provider}",
-                    self._complete_impl,
-                    prompt, system, max_tokens, temp, expect_json, schema,
-                ))
+                return str(
+                    self.circuit_breaker_registry.call(
+                        f"llm_{self.provider}",
+                        self._complete_impl,
+                        prompt,
+                        system,
+                        max_tokens,
+                        temp,
+                        expect_json,
+                        schema,
+                    )
+                )
             return self._complete_impl(prompt, system, max_tokens, temp, expect_json, schema)
         except CircuitBreakerError as e:
             logger.warning(
                 "LLM circuit breaker open (provider=%s task=%s sim=%s): %s",
-                self.provider, task_name, simulation_id, e,
+                self.provider,
+                task_name,
+                simulation_id,
+                e,
             )
             raise
         except Exception as e:
             logger.warning(
                 "LLM request failed (provider=%s task=%s sim=%s): %s",
-                self.provider, task_name, simulation_id, e,
+                self.provider,
+                task_name,
+                simulation_id,
+                e,
             )
             raise
-
 
     @retry(
         stop=stop_after_attempt(4),
@@ -750,13 +785,13 @@ class LLMClient:
         reraise=True,
     )
     def _complete_impl(
-            self,
-            prompt: str,
-            system: str | None,
-            max_tokens: int,
-            temperature: float,
-            expect_json: bool,
-            schema: dict[str, Any] | None = None,
+        self,
+        prompt: str,
+        system: str | None,
+        max_tokens: int,
+        temperature: float,
+        expect_json: bool,
+        schema: dict[str, Any] | None = None,
     ) -> str:
         """Internal implementation: send prompt to LLM."""
         provider = (self.provider or "").lower().strip()
@@ -771,7 +806,10 @@ class LLMClient:
                 prompt, system, max_tokens, temperature, expect_json, schema, vertex_required=True
             )
         raise LLMError(f"Unknown provider: {self.provider}. Use 'google-genai' (or alias 'vertex') or 'mock'.")
-    def _mock_complete(self, prompt: str, system: str | None, expect_json: bool, schema: dict[str, Any] | None = None) -> str:
+
+    def _mock_complete(
+        self, prompt: str, system: str | None, expect_json: bool, schema: dict[str, Any] | None = None
+    ) -> str:
         combined = f"{system or ''}\n{prompt}"
         if expect_json or ("valid JSON" in combined) or ("Return JSON" in combined) or ("Only valid JSON" in combined):
             if "issues" in combined and "valid" in combined:
@@ -827,14 +865,14 @@ class LLMClient:
             return client
 
     def _google_genai_complete(
-            self,
-            prompt: str,
-            system: str | None,
-            max_tokens: int,
-            temperature: float,
-            expect_json: bool,
-            schema: dict[str, Any] | None = None,
-            vertex_required: bool = False,
+        self,
+        prompt: str,
+        system: str | None,
+        max_tokens: int,
+        temperature: float,
+        expect_json: bool,
+        schema: dict[str, Any] | None = None,
+        vertex_required: bool = False,
     ) -> str:
         try:
             from google.genai import types as genai_types
@@ -880,7 +918,8 @@ class LLMClient:
                 backoff = random.uniform(15.0, 45.0)
                 logger.warning(
                     "429 RESOURCE_EXHAUSTED from %s; backing off %.1fs before retry",
-                    self.provider, backoff,
+                    self.provider,
+                    backoff,
                 )
                 time.sleep(backoff)
             else:

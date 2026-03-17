@@ -45,7 +45,11 @@ class ResourceController:
                 mem = psutil.virtual_memory().percent
                 if cpu >= self.cpu_threshold or mem >= self.memory_threshold:
                     return False
-            if self._rate_limit_remaining is not None and self._rate_limit_total is not None and self._rate_limit_total > 0:
+            if (
+                self._rate_limit_remaining is not None
+                and self._rate_limit_total is not None
+                and self._rate_limit_total > 0
+            ):
                 ratio = self._rate_limit_remaining / self._rate_limit_total
                 if ratio < self.rate_limit_threshold:
                     return False

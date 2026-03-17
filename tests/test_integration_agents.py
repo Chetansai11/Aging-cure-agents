@@ -9,6 +9,7 @@ os.environ.setdefault("LLM_PROVIDER", "mock")
 def test_load_simulations_empty_dir_uses_placeholder(project_root):
     """With empty simulations dir and placeholders, we get list from create_placeholder_simulations."""
     from src.main import create_placeholder_simulations
+
     sims = create_placeholder_simulations(3)
     assert len(sims) == 3
     assert sims[0].disease_or_focus == "aging"
@@ -17,6 +18,7 @@ def test_load_simulations_empty_dir_uses_placeholder(project_root):
 
 def test_create_simulation_from_description():
     from src.data import create_simulation_from_description
+
     desc = {"disease_or_focus": "aging", "phase": 2, "intervention": "test"}
     sim = create_simulation_from_description(desc, use_synthetic_payload=True)
     assert sim.disease_or_focus == "aging"

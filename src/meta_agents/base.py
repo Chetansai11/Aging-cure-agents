@@ -12,6 +12,7 @@ from typing import Any
 @dataclass
 class MetaTaskResult:
     """Result from a meta-agent."""
+
     meta_agent_id: str
     success: bool
     output: str

@@ -34,6 +34,7 @@ class LiteratureSynthesisAgent(BaseMetaAgent):
             from ..llm import LLMClient
             from ..llm.client import get_global_circuit_breaker_registry
             from ..settings import get_settings
+
             s = get_settings()
             llm = LLMClient(
                 provider=s.llm.provider,
@@ -44,10 +45,25 @@ class LiteratureSynthesisAgent(BaseMetaAgent):
                 use_cache=s.llm.use_cache,
                 circuit_breaker_registry=get_global_circuit_breaker_registry(),
             )
-            summaries = [{"agent": r.get("agent_id"), "findings": (r.get("findings") or "")[:400], "cures": r.get("cure_solutions", [])[:3]} for r in reports[:30]]
+            summaries = [
+                {
+                    "agent": r.get("agent_id"),
+                    "findings": (r.get("findings") or "")[:400],
+                    "cures": r.get("cure_solutions", [])[:3],
+                }
+                for r in reports[:30]
+            ]
             prompt = f"Synthesise these simulation agent reports into a short literature-style summary (2-3 paragraphs): key findings, common themes, and notable cure hypotheses.\nReports:\n{json.dumps(summaries)}"
             system = "You are a literature synthesis agent. Produce a coherent, concise synthesis. Return plain text (no JSON)."
-            resp = llm.complete(prompt=prompt, system=system, max_tokens=1024, task_name="literature_synthesis", simulation_id="general", disease="aging", expect_json=False)
+            resp = llm.complete(
+                prompt=prompt,
+                system=system,
+                max_tokens=1024,
+                task_name="literature_synthesis",
+                simulation_id="general",
+                disease="aging",
+                expect_json=False,
+            )
             return MetaTaskResult(
                 meta_agent_id=self.meta_agent_id,
                 success=True,

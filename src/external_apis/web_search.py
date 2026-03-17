@@ -31,6 +31,7 @@ class TavilyClient:
         max_results: int = 5,
     ):
         import os
+
         self.api_key = os.environ.get(api_key_env, "")
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout_seconds
@@ -68,13 +69,15 @@ class TavilyClient:
         results = data.get("results", [])
         out = []
         for item in results[:n]:
-            out.append({
-                "title": item.get("title", ""),
-                "url": item.get("url", ""),
-                "content": item.get("content", "")[:500],
-                "score": item.get("score"),
-                "source": "tavily",
-            })
+            out.append(
+                {
+                    "title": item.get("title", ""),
+                    "url": item.get("url", ""),
+                    "content": item.get("content", "")[:500],
+                    "score": item.get("score"),
+                    "source": "tavily",
+                }
+            )
         return out
 
 
@@ -83,6 +86,7 @@ def get_web_search_client() -> Optional[TavilyClient]:
     import os
 
     from ..settings import get_settings
+
     s = get_settings()
     tavily = getattr(s.external_apis, "tavily", None)
     if not tavily or not getattr(tavily, "enabled", False):

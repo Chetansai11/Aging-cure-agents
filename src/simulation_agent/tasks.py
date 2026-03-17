@@ -188,6 +188,7 @@ def task_2_improve_current(simulation: Simulation, context: dict[str, Any]) -> T
 
 # --- Task 3: Look for new data (APIs) ---
 
+
 def _search_clinical_trials(disease: str) -> list[dict[str, Any]]:
     ct = _get_ct_client()
     if not ct:
@@ -195,7 +196,12 @@ def _search_clinical_trials(disease: str) -> list[dict[str, Any]]:
     try:
         studies = ct.search(condition=disease, count=5)
         return [
-            {"source": "ClinicalTrials.gov", "nct_id": s.get("nct_id"), "title": s.get("brief_title"), "conditions": s.get("conditions", [])}
+            {
+                "source": "ClinicalTrials.gov",
+                "nct_id": s.get("nct_id"),
+                "title": s.get("brief_title"),
+                "conditions": s.get("conditions", []),
+            }
             for s in studies
         ]
     except Exception as e:
@@ -210,7 +216,12 @@ def _search_pubmed(disease: str) -> list[dict[str, Any]]:
     try:
         articles = pm.search(term=disease + " clinical trial", max_results=5)
         return [
-            {"source": "PubMed", "pmid": a.get("pmid"), "title": a.get("title"), "snippet": (a.get("snippet") or "")[:300]}
+            {
+                "source": "PubMed",
+                "pmid": a.get("pmid"),
+                "title": a.get("title"),
+                "snippet": (a.get("snippet") or "")[:300],
+            }
             for a in articles
         ]
     except Exception as e:
@@ -235,7 +246,12 @@ def _search_eu_ctr(disease: str) -> list[dict[str, Any]]:
             circuit_breaker_registry=get_global_circuit_breaker_registry(),
         )
         return [
-            {"source": "EU_CT_Register", "eudract_id": row.get("eudract_id"), "title": row.get("title"), "condition": row.get("condition")}
+            {
+                "source": "EU_CT_Register",
+                "eudract_id": row.get("eudract_id"),
+                "title": row.get("title"),
+                "condition": row.get("condition"),
+            }
             for row in eu.search(query=disease, count=3)
         ]
     except Exception as e:
@@ -264,7 +280,9 @@ def task_3_look_for_new_data(simulation: Simulation, context: dict[str, Any]) ->
     new_data = _search_clinical_trials(disease) + _search_pubmed(disease) + _search_eu_ctr(disease)
     web_search_results = _search_web(disease)
     if not new_data and not web_search_results:
-        new_data = [{"source": "none", "topic": disease, "snippet": "No external data found (APIs disabled or failed)."}]
+        new_data = [
+            {"source": "none", "topic": disease, "snippet": "No external data found (APIs disabled or failed)."}
+        ]
     return TaskResult(
         task_name="look_for_new_data",
         success=True,
@@ -387,8 +405,16 @@ task_5_propose_new_ideas.task_name = "propose_new_ideas"  # type: ignore[attr-de
 def _register_default_tasks() -> None:
     from ..plugins import simulation_task_registry
 
-    for fn in [task_1_verify_simulation, task_2_improve_current, task_3_look_for_new_data, task_4_find_cure_solution, task_5_propose_new_ideas]:
-        simulation_task_registry.register(fn, name=getattr(fn, "task_name", fn.__name__.replace("task_", "").replace("_", "-")))
+    for fn in [
+        task_1_verify_simulation,
+        task_2_improve_current,
+        task_3_look_for_new_data,
+        task_4_find_cure_solution,
+        task_5_propose_new_ideas,
+    ]:
+        simulation_task_registry.register(
+            fn, name=getattr(fn, "task_name", fn.__name__.replace("task_", "").replace("_", "-"))
+        )
 
 
 _register_default_tasks()

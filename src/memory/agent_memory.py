@@ -40,22 +40,22 @@ class AgentMemory:
         data, _ = load_with_verify(self.persist_path)
         if data is None:
             return
-        self._reports = data.get("reports", [])[-self.max_history:]
-        self._findings = data.get("findings", [])[-self.max_history:]
-        self._improvements = data.get("improvements", [])[-self.max_history:]
-        self._cure_solutions = data.get("cure_solutions", [])[-self.max_history:]
-        self._new_ideas = data.get("new_ideas", [])[-self.max_history:]
+        self._reports = data.get("reports", [])[-self.max_history :]
+        self._findings = data.get("findings", [])[-self.max_history :]
+        self._improvements = data.get("improvements", [])[-self.max_history :]
+        self._cure_solutions = data.get("cure_solutions", [])[-self.max_history :]
+        self._new_ideas = data.get("new_ideas", [])[-self.max_history :]
 
     def save(self) -> None:
         if not self.persist_path:
             return
         payload = {
             "agent_id": self.agent_id,
-            "reports": self._reports[-self.max_history:],
-            "findings": self._findings[-self.max_history:],
-            "improvements": self._improvements[-self.max_history:],
-            "cure_solutions": self._cure_solutions[-self.max_history:],
-            "new_ideas": self._new_ideas[-self.max_history:],
+            "reports": self._reports[-self.max_history :],
+            "findings": self._findings[-self.max_history :],
+            "improvements": self._improvements[-self.max_history :],
+            "cure_solutions": self._cure_solutions[-self.max_history :],
+            "new_ideas": self._new_ideas[-self.max_history :],
         }
         if not save_with_backup(self.persist_path, payload):
             logger.warning("AgentMemory save failed for %s", self.agent_id)
@@ -63,19 +63,19 @@ class AgentMemory:
     def add_report(self, report_dict: dict[str, Any]) -> None:
         self._reports.append(report_dict)
         if len(self._reports) > self.max_history:
-            self._reports = self._reports[-self.max_history:]
-        for s in (report_dict.get("cure_solutions") or []):
+            self._reports = self._reports[-self.max_history :]
+        for s in report_dict.get("cure_solutions") or []:
             if s and s not in self._cure_solutions:
                 self._cure_solutions.append(s)
-        for s in (report_dict.get("new_ideas") or []):
+        for s in report_dict.get("new_ideas") or []:
             if s and s not in self._new_ideas:
                 self._new_ideas.append(s)
-        for s in (report_dict.get("improvements") or []):
+        for s in report_dict.get("improvements") or []:
             if s and s not in self._improvements:
                 self._improvements.append(s)
         self._findings.append(report_dict.get("findings", "")[:500])
         if len(self._findings) > self.max_history:
-            self._findings = self._findings[-self.max_history:]
+            self._findings = self._findings[-self.max_history :]
         self.save()
 
     def get_context_summary(self) -> str:

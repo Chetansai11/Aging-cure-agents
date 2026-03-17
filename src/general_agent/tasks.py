@@ -170,6 +170,7 @@ Return JSON only: {"hypothesis": "...", "confidence": 0.85, "reason": "one sente
 # Tiered aggregation
 # ---------------------------------------------------------------------------
 
+
 def _summarise_chunk(llm: Any, reports_chunk: list[dict], task_name_prefix: str) -> str:
     """Summarise one chunk of reports into one short summary (tier-1)."""
     summaries = [
@@ -241,6 +242,7 @@ def aggregate_reports_tiered(reports: list[dict], group_size: int = 10) -> Gener
 # Simple (non-tiered) aggregation
 # ---------------------------------------------------------------------------
 
+
 def aggregate_reports(reports: list[dict]) -> GeneralTaskResult:
     """Use LLM to summarise all agent reports; extract trends and cure highlights."""
     if not reports:
@@ -288,6 +290,7 @@ def aggregate_reports(reports: list[dict]) -> GeneralTaskResult:
 # Clinical trial search
 # ---------------------------------------------------------------------------
 
+
 def search_clinical_trial_data(query: str) -> GeneralTaskResult:
     """Search ClinicalTrials.gov and PubMed for real data."""
     results: list[dict] = []
@@ -331,6 +334,7 @@ def search_clinical_trial_data(query: str) -> GeneralTaskResult:
 # ---------------------------------------------------------------------------
 # Synthetic data generation
 # ---------------------------------------------------------------------------
+
 
 def _parse_jsonl(text: str) -> list[dict]:
     """Parse JSONL or single-JSON from LLM response."""
@@ -383,6 +387,7 @@ def generate_synthetic_data(spec: dict[str, Any]) -> GeneralTaskResult:
 # Decide new agents
 # ---------------------------------------------------------------------------
 
+
 def decide_new_agents(
     reports: list[dict],
     current_count: int,
@@ -427,6 +432,7 @@ def decide_new_agents(
 # ---------------------------------------------------------------------------
 # Cure confidence
 # ---------------------------------------------------------------------------
+
 
 def evaluate_cure_confidence(
     cure_solutions: list[str],

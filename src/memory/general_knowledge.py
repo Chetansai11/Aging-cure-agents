@@ -49,13 +49,17 @@ class GeneralKnowledge:
         if not save_with_backup(self.path, payload):
             logger.warning("GeneralKnowledge save failed: %s", self.path)
 
-    def add_cure_finding(self, intervention: str, confidence: float, source: str, meta: dict[str, Any] | None = None) -> None:
-        self.cures.append({
-            "intervention": intervention,
-            "confidence": confidence,
-            "source": source,
-            "meta": meta or {},
-        })
+    def add_cure_finding(
+        self, intervention: str, confidence: float, source: str, meta: dict[str, Any] | None = None
+    ) -> None:
+        self.cures.append(
+            {
+                "intervention": intervention,
+                "confidence": confidence,
+                "source": source,
+                "meta": meta or {},
+            }
+        )
         self.save()
 
     def add_idea(self, idea: str, disease: str, source_agent: str) -> None:

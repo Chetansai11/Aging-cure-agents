@@ -15,6 +15,7 @@ class HandoffState:
     State passed between steps in the handoff workflow.
     Each step reads from and writes to this state so the next step can use it.
     """
+
     # Step 1: verify
     verification_issues: list[str] = field(default_factory=list)
     verification_valid: bool = True

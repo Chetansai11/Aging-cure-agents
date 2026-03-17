@@ -44,14 +44,23 @@ def create_placeholder_simulations(count: int) -> list[Simulation]:
     sims = []
     for i in range(count):
         sim_type = SimulationType.RETROSPECTIVE if i < 29 else SimulationType.BLINDED
-        sims.append(Simulation(
-            id=f"sim_{i:03d}",
-            type=sim_type,
-            disease_or_focus="aging",
-            payload={"placeholder": True, "index": i, "phase": 2, "intervention": "placeholder", "outcome_measures": ["primary"], "enrollment": 100},
-            metadata={"retrospective": i < 29, "blinded": i >= 29},
-            results_known=i < 29,
-        ))
+        sims.append(
+            Simulation(
+                id=f"sim_{i:03d}",
+                type=sim_type,
+                disease_or_focus="aging",
+                payload={
+                    "placeholder": True,
+                    "index": i,
+                    "phase": 2,
+                    "intervention": "placeholder",
+                    "outcome_measures": ["primary"],
+                    "enrollment": 100,
+                },
+                metadata={"retrospective": i < 29, "blinded": i >= 29},
+                results_known=i < 29,
+            )
+        )
     return sims
 
 
@@ -192,6 +201,7 @@ class AgentSystem:
         st = self.settings
         if st.metrics.enabled:
             from src.utils.prometheus_metrics import expose_prometheus, set_agents_active
+
             expose_prometheus(st.metrics.port)
             set_agents_active(len(self.agents))
 
@@ -200,6 +210,7 @@ class AgentSystem:
             return
 
         from src.utils.health_server import set_ready, start_health_server
+
         start_health_server(health_port)
         set_ready(False)
 
@@ -366,6 +377,7 @@ class AgentSystem:
         try:
             from src.llm import LLMClient
             from src.llm.client import get_global_circuit_breaker_registry
+
             llm = LLMClient(
                 provider=self.settings.llm.provider,
                 model=self.settings.llm.model,

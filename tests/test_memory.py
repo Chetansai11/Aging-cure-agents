@@ -1,4 +1,5 @@
 """Tests for memory: AgentMemory persistence, GeneralKnowledge add/save/load."""
+
 import os
 import sys
 from pathlib import Path
@@ -13,12 +14,14 @@ from src.memory.general_knowledge import GeneralKnowledge
 class TestAgentMemory:
     def test_add_report(self):
         mem = AgentMemory(agent_id="test-1")
-        mem.add_report({
-            "findings": "found something",
-            "cure_solutions": ["cure-A"],
-            "new_ideas": ["idea-1"],
-            "improvements": ["imp-1"],
-        })
+        mem.add_report(
+            {
+                "findings": "found something",
+                "cure_solutions": ["cure-A"],
+                "new_ideas": ["idea-1"],
+                "improvements": ["imp-1"],
+            }
+        )
         assert len(mem.get_recent_reports()) == 1
         assert "cure-A" in mem._cure_solutions
         assert "idea-1" in mem._new_ideas

@@ -1,4 +1,5 @@
 """Tests for GeneralAgent: report filtering, cure confidence, agent stats."""
+
 import os
 import sys
 from pathlib import Path
@@ -130,23 +131,27 @@ class TestGeneralAgentReportFiltering:
 
     def test_agent_stats_track_failures(self, tmp_path):
         agent = self._make_agent(tmp_path)
-        agent.receive_message(Message(
-            type=MessageType.AGENT_REPORT,
-            source_id="sim-1",
-            target_id=None,
-            payload={"agent_id": "sim-1", "status": "failed"},
-        ))
-        agent.receive_message(Message(
-            type=MessageType.AGENT_REPORT,
-            source_id="sim-1",
-            target_id=None,
-            payload={
-                "agent_id": "sim-1",
-                "status": "success",
-                "findings": "ok",
-                "cure_solutions": ["c1"],
-            },
-        ))
+        agent.receive_message(
+            Message(
+                type=MessageType.AGENT_REPORT,
+                source_id="sim-1",
+                target_id=None,
+                payload={"agent_id": "sim-1", "status": "failed"},
+            )
+        )
+        agent.receive_message(
+            Message(
+                type=MessageType.AGENT_REPORT,
+                source_id="sim-1",
+                target_id=None,
+                payload={
+                    "agent_id": "sim-1",
+                    "status": "success",
+                    "findings": "ok",
+                    "cure_solutions": ["c1"],
+                },
+            )
+        )
         agent._process_inbox()
 
         with patch("src.general_agent.agent.aggregate_reports") as mock_agg:

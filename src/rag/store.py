@@ -25,7 +25,9 @@ def get_rag_store(persist_dir: str = "data/rag_chroma", enabled: bool = True):
     persist = Path(persist_dir)
     persist.mkdir(parents=True, exist_ok=True)
     client = chromadb.PersistentClient(path=str(persist), settings=ChromaSettings(anonymized_telemetry=False))
-    collection = client.get_or_create_collection("aging_cure_docs", metadata={"description": "Literature and trial snippets"})
+    collection = client.get_or_create_collection(
+        "aging_cure_docs", metadata={"description": "Literature and trial snippets"}
+    )
     return RAGStore(collection)
 
 

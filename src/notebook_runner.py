@@ -91,8 +91,7 @@ def run_notebook(
     has_errors = len(cell_errors) > 0
     if has_errors:
         error_summary = "; ".join(
-            f"Cell {e['cell_index']}: {e['error_type']}: {e['error_message']}"
-            for e in cell_errors[:5]
+            f"Cell {e['cell_index']}: {e['error_type']}: {e['error_message']}" for e in cell_errors[:5]
         )
         tb_combined = "\n---\n".join(e["traceback_text"] for e in cell_errors[:10])
     else:
@@ -128,13 +127,15 @@ def _execute_notebook_inprocess(nb: Any) -> list[dict]:
             exec(compile(source, f"<cell {cell.get('id', '')}>", "exec"), namespace)
         except Exception as e:
             tb_text = traceback.format_exc()
-            cell_errors.append({
-                "cell_index": idx,
-                "cell_id": cell.get("id", ""),
-                "error_type": type(e).__name__,
-                "error_message": str(e)[:500],
-                "traceback_text": tb_text[:2000],
-            })
+            cell_errors.append(
+                {
+                    "cell_index": idx,
+                    "cell_id": cell.get("id", ""),
+                    "error_type": type(e).__name__,
+                    "error_message": str(e)[:500],
+                    "traceback_text": tb_text[:2000],
+                }
+            )
             print(f"[Notebook cell error: {e}]", file=sys.stdout)
     return cell_errors
 

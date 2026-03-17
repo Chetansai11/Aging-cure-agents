@@ -70,9 +70,11 @@ class ClinicalTrialsGovClient:
         except httpx.HTTPError as e:
             logger.warning("ClinicalTrials.gov request failed: %s", e)
             from ..utils.prometheus_metrics import increment_api_errors
+
             increment_api_errors()
             return []
         from ..utils.prometheus_metrics import increment_api_calls
+
         increment_api_calls()
         studies = data.get("studies") or []
         out = []
@@ -80,10 +82,12 @@ class ClinicalTrialsGovClient:
             protocol = s.get("protocolSection", {}) or {}
             ident = protocol.get("identificationModule", {}) or {}
             cond = protocol.get("conditionsModule", {}) or {}
-            out.append({
-                "nct_id": ident.get("nctId"),
-                "brief_title": ident.get("briefTitle"),
-                "conditions": cond.get("conditions", []),
-                "source": "ClinicalTrials.gov",
-            })
+            out.append(
+                {
+                    "nct_id": ident.get("nctId"),
+                    "brief_title": ident.get("briefTitle"),
+                    "conditions": cond.get("conditions", []),
+                    "source": "ClinicalTrials.gov",
+                }
+            )
         return out

@@ -30,7 +30,9 @@ def circuit_breaker_wrap(
     def decorator(fn: Callable[..., T]) -> Callable[..., T]:
         def wrapper(*args: object, **kwargs: object) -> T:
             return breaker.call(fn, *args, **kwargs)
+
         return wrapper
+
     return decorator
 
 

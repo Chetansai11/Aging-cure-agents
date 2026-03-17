@@ -36,6 +36,7 @@ class AgentMemorySQLite:
     def _init_db(self) -> None:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         import sqlite3
+
         conn = sqlite3.connect(str(self.db_path))
         conn.execute("""
             CREATE TABLE IF NOT EXISTS agent_reports (
@@ -48,6 +49,7 @@ class AgentMemorySQLite:
 
     def _load(self) -> None:
         import sqlite3
+
         try:
             conn = sqlite3.connect(str(self.db_path))
             rows = conn.execute(
@@ -58,13 +60,13 @@ class AgentMemorySQLite:
             for (report_json,) in reversed(rows):
                 r = json.loads(report_json)
                 self._reports.append(r)
-                for s in (r.get("cure_solutions") or []):
+                for s in r.get("cure_solutions") or []:
                     if s and s not in self._cure_solutions:
                         self._cure_solutions.append(s)
-                for s in (r.get("new_ideas") or []):
+                for s in r.get("new_ideas") or []:
                     if s and s not in self._new_ideas:
                         self._new_ideas.append(s)
-                for s in (r.get("improvements") or []):
+                for s in r.get("improvements") or []:
                     if s and s not in self._improvements:
                         self._improvements.append(s)
                 self._findings.append((r.get("findings") or "")[:500])
@@ -77,19 +79,20 @@ class AgentMemorySQLite:
     def add_report(self, report_dict: dict[str, Any]) -> None:
         import sqlite3
         import time
+
         self._reports.append(report_dict)
-        for s in (report_dict.get("cure_solutions") or []):
+        for s in report_dict.get("cure_solutions") or []:
             if s and s not in self._cure_solutions:
                 self._cure_solutions.append(s)
-        for s in (report_dict.get("new_ideas") or []):
+        for s in report_dict.get("new_ideas") or []:
             if s and s not in self._new_ideas:
                 self._new_ideas.append(s)
-        for s in (report_dict.get("improvements") or []):
+        for s in report_dict.get("improvements") or []:
             if s and s not in self._improvements:
                 self._improvements.append(s)
         self._findings.append((report_dict.get("findings") or "")[:500])
         if len(self._reports) > self.max_history:
-            self._reports = self._reports[-self.max_history:]
+            self._reports = self._reports[-self.max_history :]
         try:
             conn = sqlite3.connect(str(self.db_path))
             conn.execute(

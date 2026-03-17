@@ -24,6 +24,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 def e2e_simulation():
     """Single simulation for E2E run."""
     from src.data.schemas import Simulation, SimulationType
+
     return Simulation(
         id="e2e_sim_001",
         type=SimulationType.RETROSPECTIVE,
@@ -38,6 +39,7 @@ def e2e_simulation():
 def message_hub_and_cure_findings():
     """Shared hub and list to capture CURE_FINDING messages."""
     from src.orchestration.messaging import MessageHub, MessageType
+
     hub = MessageHub()
     cure_findings = []
 

@@ -187,9 +187,11 @@ class PubMedClient:
         except (httpx.HTTPError, PubMedError) as e:
             logger.warning("PubMed request failed: %s", e)
             from ..utils.prometheus_metrics import increment_api_errors
+
             increment_api_errors()
             return []
         from ..utils.prometheus_metrics import increment_api_calls
+
         increment_api_calls()
         id_list = data.get("esearchresult", {}).get("idlist", [])
         if not id_list:
@@ -218,15 +220,18 @@ class PubMedClient:
         except (httpx.HTTPError, PubMedError) as e:
             logger.warning("PubMed efetch failed: %s", e)
             from ..utils.prometheus_metrics import increment_api_errors
+
             increment_api_errors()
         out = []
         for i, pmid in enumerate(id_list):
-            out.append({
-                "pmid": pmid,
-                "title": f"PubMed {pmid}",
-                "snippet": text[:500] if i == 0 else "",
-                "source": "PubMed",
-            })
+            out.append(
+                {
+                    "pmid": pmid,
+                    "title": f"PubMed {pmid}",
+                    "snippet": text[:500] if i == 0 else "",
+                    "source": "PubMed",
+                }
+            )
         return out
 
     def _request_with_backoff(

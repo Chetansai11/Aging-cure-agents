@@ -82,7 +82,13 @@ def run_handoff_via_langgraph(
     graph.add_edge("innovate", END)
     app = graph.compile()
 
-    initial: dict = {"simulation": simulation, "context": context, "step_outputs": [], "cure_solutions": [], "new_ideas": []}
+    initial: dict = {
+        "simulation": simulation,
+        "context": context,
+        "step_outputs": [],
+        "cure_solutions": [],
+        "new_ideas": [],
+    }
     try:
         final = app.invoke(initial)
         return dict(final)

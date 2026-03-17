@@ -35,6 +35,7 @@ class LLMCache:
             return None
         try:
             import time
+
             age = time.time() - cache_file.stat().st_mtime
             if age > self.max_age_seconds:
                 cache_file.unlink()

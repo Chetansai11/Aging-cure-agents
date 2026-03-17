@@ -26,6 +26,7 @@ class CostController:
 
     def record_tokens(self, prompt_tokens: int, completion_tokens: int) -> None:
         import time
+
         with self._lock:
             now = time.time()
             if now - self._hour_start >= 3600:

@@ -1,4 +1,5 @@
 """Tests for src.utils.llm_json: parse_llm_json, strip_and_parse_llm_json, edge cases."""
+
 import json
 import os
 import sys
@@ -17,7 +18,7 @@ class TestParseLlmJson:
         assert parse_llm_json('{"a": 1}') == {"a": 1}
 
     def test_plain_array(self):
-        assert parse_llm_json('[1, 2, 3]') == [1, 2, 3]
+        assert parse_llm_json("[1, 2, 3]") == [1, 2, 3]
 
     def test_strips_markdown_fence(self):
         text = '```json\n{"key": "value"}\n```'

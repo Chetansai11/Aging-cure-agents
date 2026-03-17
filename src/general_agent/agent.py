@@ -75,6 +75,7 @@ class GeneralAgent:
 
     def _register_default_meta_agents(self) -> None:
         from ..meta_agents import LiteratureSynthesisAgent, SyntheticDesignAgent
+
         self._meta_agents = [LiteratureSynthesisAgent(), SyntheticDesignAgent()]
 
     def receive_message(self, msg: Message) -> None:
@@ -109,6 +110,7 @@ class GeneralAgent:
             if msg.type == MessageType.AGENT_REPORT:
                 self._aggregated_reports.append(msg.payload)
                 from ..utils.prometheus_metrics import increment_reports_processed
+
                 increment_reports_processed()
             elif msg.type == MessageType.NEW_AGENT_REQUEST and self._on_new_agent_request:
                 self._on_new_agent_request(msg.payload)
@@ -161,7 +163,9 @@ class GeneralAgent:
                 tb = fr.get("error_traceback") or ""
                 logger.debug(
                     "FAILED report detail: agent=%s sim=%s error_traceback=%.500s",
-                    fr.get("agent_id"), fr.get("simulation_id"), tb,
+                    fr.get("agent_id"),
+                    fr.get("simulation_id"),
+                    tb,
                 )
         return good, failed
 
@@ -179,7 +183,9 @@ class GeneralAgent:
             if r.get("status") == "failed":
                 self._agent_stats[aid]["failed_cycles"] = self._agent_stats[aid].get("failed_cycles", 0) + 1
             else:
-                self._agent_stats[aid]["total_cure_hypotheses"] = self._agent_stats[aid].get("total_cure_hypotheses", 0) + len(r.get("cure_solutions") or [])
+                self._agent_stats[aid]["total_cure_hypotheses"] = self._agent_stats[aid].get(
+                    "total_cure_hypotheses", 0
+                ) + len(r.get("cure_solutions") or [])
 
     # ------------------------------------------------------------------
     # Sub-step: aggregate reports (tiered if large)
@@ -187,6 +193,7 @@ class GeneralAgent:
 
     def _aggregate(self, good_reports: list[dict]) -> Any:
         from ..settings import get_settings
+
         st = get_settings()
         threshold = getattr(st.general_agent, "tiered_aggregation_threshold", 12)
         group_size = getattr(st.general_agent, "tiered_aggregation_group_size", 10)
@@ -220,7 +227,9 @@ class GeneralAgent:
                 "aging",
                 "literature_synthesis",
             )
-        synthetic_designs: list[dict[Any, Any]] = meta_results.get("synthetic_design", {}).get("data", {}).get("designs", [])
+        synthetic_designs: list[dict[Any, Any]] = (
+            meta_results.get("synthetic_design", {}).get("data", {}).get("designs", [])
+        )
 
         for topic in (agg.data.get("top_progress") or [])[:5]:
             self._knowledge.add_trend(topic, "progress", 1.0)
@@ -238,25 +247,33 @@ class GeneralAgent:
         retrospective_count = sum(1 for r in good_reports if r.get("raw", {}).get("results_known") is True)
         retrieved_context = self._retrieve_rag_context()
         use_llm = self._get_use_llm_flag()
-        scored = evaluate_cure_confidence(all_cures, good_reports, retrospective_count, use_llm=use_llm, retrieved_context=retrieved_context)
+        scored = evaluate_cure_confidence(
+            all_cures, good_reports, retrospective_count, use_llm=use_llm, retrieved_context=retrieved_context
+        )
         to_emit = should_emit_cure_finding(scored, self._cure_threshold)
         for cure_text, confidence in to_emit:
             self._knowledge.add_cure_finding(
-                cure_text, confidence, "general_aggregate",
+                cure_text,
+                confidence,
+                "general_aggregate",
                 {"reports": len(good_reports), "failed_excluded": len(failed_reports)},
             )
             from ..utils.prometheus_metrics import increment_cure_findings
+
             increment_cure_findings()
             if self._message_hub:
-                self._message_hub.publish(Message(
-                    type=MessageType.CURE_FINDING,
-                    source_id=self.agent_id,
-                    target_id=None,
-                    payload={"cure": cure_text, "confidence": confidence, "source": "general"},
-                ))
+                self._message_hub.publish(
+                    Message(
+                        type=MessageType.CURE_FINDING,
+                        source_id=self.agent_id,
+                        target_id=None,
+                        payload={"cure": cure_text, "confidence": confidence, "source": "general"},
+                    )
+                )
                 logger.info("CURE_FINDING emitted: confidence=%.2f %s", confidence, cure_text[:80])
             try:
                 from ..utils.webhooks import notify_cure_finding
+
                 notify_cure_finding(cure_text, confidence, "general_aggregate", {"reports": len(good_reports)})
             except Exception as e:
                 logger.debug("Webhook notification failed: %s", e)
@@ -265,6 +282,7 @@ class GeneralAgent:
         try:
             from ..rag import get_rag_store
             from ..settings import get_settings
+
             st = get_settings()
             if getattr(st.general_agent, "cure_confidence_use_llm", False):
                 store = get_rag_store(
@@ -281,6 +299,7 @@ class GeneralAgent:
     def _get_use_llm_flag(self) -> bool:
         try:
             from ..settings import get_settings
+
             return get_settings().general_agent.cure_confidence_use_llm
         except Exception as e:
             logger.debug("Could not read cure_confidence_use_llm setting: %s", e)
@@ -313,12 +332,14 @@ class GeneralAgent:
             if desc and self._on_new_agent_request:
                 self._on_new_agent_request(desc)
                 if self._message_hub:
-                    self._message_hub.publish(Message(
-                        type=MessageType.NEW_AGENT_REQUEST,
-                        source_id=self.agent_id,
-                        target_id=None,
-                        payload=desc,
-                    ))
+                    self._message_hub.publish(
+                        Message(
+                            type=MessageType.NEW_AGENT_REQUEST,
+                            source_id=self.agent_id,
+                            target_id=None,
+                            payload=desc,
+                        )
+                    )
 
     # ------------------------------------------------------------------
     # Sub-step: retire underperforming agents
@@ -326,8 +347,7 @@ class GeneralAgent:
 
     def _retire_underperformers(self) -> None:
         to_retire = [
-            aid for aid, stats in list(self._agent_stats.items())
-            if self._retirement_policy.should_retire(stats)
+            aid for aid, stats in list(self._agent_stats.items()) if self._retirement_policy.should_retire(stats)
         ]
         for aid in to_retire:
             if self._on_agent_retire:

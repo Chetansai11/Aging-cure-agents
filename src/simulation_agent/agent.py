@@ -49,6 +49,7 @@ class SimulationAgent:
         # Adaptive polling: longer for retrospective (known results), shorter for blinded/prospective
         if poll_interval is None:
             from ..settings import get_settings
+
             s = get_settings()
             if simulation.results_known:
                 self._poll_interval = s.simulation_agent.poll_interval_seconds * 2  # Slower for retrospective
@@ -62,6 +63,7 @@ class SimulationAgent:
             max_history=max_memory_history,
         )
         from ..settings import get_settings
+
         self._use_handoff = get_settings().simulation_agent.use_handoff_workflow
 
     def set_hub(self, hub: MessageHub) -> None:
@@ -123,6 +125,7 @@ class SimulationAgent:
             tasks = simulation_task_registry.all_tasks()
             if not tasks:
                 from .tasks import ALL_TASKS
+
                 tasks = ALL_TASKS
             for task_fn in tasks:
                 try:
@@ -160,5 +163,6 @@ class SimulationAgent:
         )
         self._memory.add_report(report.to_dict())
         from ..utils.prometheus_metrics import increment_simulation_cycles
+
         increment_simulation_cycles()
         return report

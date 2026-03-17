@@ -30,6 +30,7 @@ def get_tasks_in_handoff_order() -> list[Callable]:
     all_tasks = simulation_task_registry.all_tasks()
     if not all_tasks:
         from ..simulation_agent.tasks import ALL_TASKS
+
         all_tasks = ALL_TASKS
     name_to_fn = {getattr(fn, "task_name", fn.__name__): fn for fn in all_tasks}
     ordered = []

@@ -30,6 +30,7 @@ def _load_entry_points() -> None:
     """Load entry points from aging_cure.data_sources."""
     try:
         import importlib.metadata
+
         eps = importlib.metadata.entry_points()
         select_fn = getattr(eps, "select", None)
         get_fn = getattr(eps, "get", None)

@@ -1,6 +1,5 @@
 """Tests for data schemas and validation."""
 
-
 from src.data.schemas import (
     AgentReport,
     Simulation,

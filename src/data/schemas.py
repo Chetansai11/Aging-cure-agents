@@ -54,6 +54,7 @@ class SimulationType(str, Enum):
 @dataclass
 class Simulation:
     """Single clinical trial simulation with full trial fields."""
+
     id: str
     type: SimulationType
     disease_or_focus: str
@@ -101,6 +102,7 @@ class ReportStatus(str, Enum):
 @dataclass
 class AgentReport:
     """Report from a Simulation Agent to the General Agent."""
+
     agent_id: str
     simulation_id: str
     task: str

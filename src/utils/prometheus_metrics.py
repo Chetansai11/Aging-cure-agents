@@ -77,6 +77,7 @@ def expose_prometheus(port: int = 9090) -> Any:
     """Start Prometheus HTTP server (if prometheus_client installed)."""
     try:
         from prometheus_client import Counter, Gauge, start_http_server
+
         # Define Prometheus metrics
         reports_counter = Counter("reports_processed_total", "Total reports processed")
         cures_counter = Counter("cure_findings_total", "Total cure findings")

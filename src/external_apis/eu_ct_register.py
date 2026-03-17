@@ -82,12 +82,14 @@ class EUCTRegisterClient:
             return []
         for t in trials[:count]:
             if isinstance(t, dict):
-                out.append({
-                    "eudract_id": t.get("eudractId") or t.get("eudract_id"),
-                    "title": t.get("title") or t.get("trialName", ""),
-                    "condition": t.get("condition", ""),
-                    "source": "EU_CT_Register",
-                })
+                out.append(
+                    {
+                        "eudract_id": t.get("eudractId") or t.get("eudract_id"),
+                        "title": t.get("title") or t.get("trialName", ""),
+                        "condition": t.get("condition", ""),
+                        "source": "EU_CT_Register",
+                    }
+                )
         return out
 
     def _parse_html_response(self, html: str, query: str, count: int) -> list[dict[str, Any]]:
@@ -98,14 +100,16 @@ class EUCTRegisterClient:
         # Simple extraction: look for EudraCT numbers and preceding title-like text
         for m in eudract_re.finditer(html):
             eudract_id = m.group(1)
-            snippet = html[max(0, m.start() - 200):m.end() + 100]
+            snippet = html[max(0, m.start() - 200) : m.end() + 100]
             title = snippet[:200].split(">")[-1].strip() if ">" in snippet else ""
-            out.append({
-                "eudract_id": eudract_id,
-                "title": title or query,
-                "condition": query,
-                "source": "EU_CT_Register",
-            })
+            out.append(
+                {
+                    "eudract_id": eudract_id,
+                    "title": title or query,
+                    "condition": query,
+                    "source": "EU_CT_Register",
+                }
+            )
             if len(out) >= count:
                 break
         return out

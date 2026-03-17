@@ -123,13 +123,20 @@ class GeneralAgentSettings(BaseSettings):
     cure_confidence_threshold: float = 0.75
     cure_confidence_use_llm: bool = False
     max_agents_cap: Optional[int] = Field(default=None, description="Maximum agents (None = unlimited)")
-    tiered_aggregation_threshold: int = Field(default=12, description="Use tiered summarisation when report count exceeds this")
-    tiered_aggregation_group_size: int = Field(default=10, description="Reports per tier-1 group in Mount Sinai pattern")
+    tiered_aggregation_threshold: int = Field(
+        default=12, description="Use tiered summarisation when report count exceeds this"
+    )
+    tiered_aggregation_group_size: int = Field(
+        default=10, description="Reports per tier-1 group in Mount Sinai pattern"
+    )
 
 
 class PluginsSettings(BaseSettings):
     model_config = SettingsConfigDict(extra="ignore")
-    agent_dir: Optional[str] = Field(default=None, description="Directory of Python files defining custom simulation agent (Agent class or create_agent)")
+    agent_dir: Optional[str] = Field(
+        default=None,
+        description="Directory of Python files defining custom simulation agent (Agent class or create_agent)",
+    )
 
 
 class RAGSettings(BaseSettings):
@@ -159,15 +166,21 @@ class DataSettings(BaseSettings):
 class DeploymentSettings(BaseSettings):
     model_config = SettingsConfigDict(extra="ignore")
     graceful_shutdown_timeout_seconds: int = 30
-    supervisor_interval_seconds: int = Field(default=30, description="Health-check supervisor: ping agents and restart failed ones")
-    notebook_timeout_seconds: int = Field(default=300, description="Timeout per notebook execution when using notebook agents")
+    supervisor_interval_seconds: int = Field(
+        default=30, description="Health-check supervisor: ping agents and restart failed ones"
+    )
+    notebook_timeout_seconds: int = Field(
+        default=300, description="Timeout per notebook execution when using notebook agents"
+    )
     llm_startup_self_test: bool = Field(default=True, description="Run a one-time LLM probe before reporting /ready")
     llm_startup_fail_open: bool = Field(default=False, description="If true, mark ready even when LLM probe fails")
 
 
 class NotificationsSettings(BaseSettings):
     model_config = SettingsConfigDict(extra="ignore")
-    cure_finding_webhook_urls: list[str] = Field(default_factory=list, description="POST CURE_FINDING to these URLs (Slack, etc.)")
+    cure_finding_webhook_urls: list[str] = Field(
+        default_factory=list, description="POST CURE_FINDING to these URLs (Slack, etc.)"
+    )
 
 
 class MetricsSettings(BaseSettings):

@@ -29,6 +29,7 @@ class SyntheticDesignAgent(BaseMetaAgent):
             from ..llm import LLMClient
             from ..llm.client import get_global_circuit_breaker_registry
             from ..settings import get_settings
+
             s = get_settings()
             llm = LLMClient(
                 provider=s.llm.provider,
@@ -39,9 +40,17 @@ class SyntheticDesignAgent(BaseMetaAgent):
                 use_cache=s.llm.use_cache,
                 circuit_breaker_registry=get_global_circuit_breaker_registry(),
             )
-            prompt = f"Given these cure findings and report context, propose 1-2 new simulation designs (disease focus, phase, intervention type) that would best advance the aging-cure goal.\nCure highlights: {knowledge_cures[:10]}\nReport count: {len(reports)}.\nReturn JSON: {{\"designs\": [{{\"disease_or_focus\": \"...\", \"phase\": 2, \"intervention\": \"...\"}}]}}"
+            prompt = f'Given these cure findings and report context, propose 1-2 new simulation designs (disease focus, phase, intervention type) that would best advance the aging-cure goal.\nCure highlights: {knowledge_cures[:10]}\nReport count: {len(reports)}.\nReturn JSON: {{"designs": [{{"disease_or_focus": "...", "phase": 2, "intervention": "..."}}]}}'
             system = "You are a synthetic design meta-agent. Output only valid JSON."
-            resp = llm.complete(prompt=prompt, system=system, max_tokens=512, task_name="synthetic_design", simulation_id="general", disease="aging", expect_json=True)
+            resp = llm.complete(
+                prompt=prompt,
+                system=system,
+                max_tokens=512,
+                task_name="synthetic_design",
+                simulation_id="general",
+                disease="aging",
+                expect_json=True,
+            )
             parsed = strip_and_parse_llm_json(resp)
             designs = parsed.get("designs", [])
             return MetaTaskResult(

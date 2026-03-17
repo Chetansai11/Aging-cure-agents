@@ -108,7 +108,9 @@ class NotebookSimulationAgent:
             findings = f"[FAILED: {result.get('error', 'unknown error')}]\n{findings}"
             logger.warning(
                 "Notebook %s FAILED for agent %s: %d cell errors",
-                self._notebook_path.name, self.agent_id, len(cell_errors),
+                self._notebook_path.name,
+                self.agent_id,
+                len(cell_errors),
             )
 
         report = AgentReport(

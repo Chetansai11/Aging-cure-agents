@@ -12,6 +12,7 @@ from src.external_apis.pubmed import PubMedClient
 # ClinicalTrials.gov
 # ---------------------------------------------------------------------------
 
+
 class TestClinicalTrialsGovClient:
     """Tests for ClinicalTrialsGovClient.search()."""
 
@@ -92,9 +93,7 @@ class TestClinicalTrialsGovClient:
 
     @respx.mock
     def test_search_missing_fields_handled(self):
-        payload = {
-            "studies": [{"protocolSection": {}}]
-        }
+        payload = {"studies": [{"protocolSection": {}}]}
         respx.get("https://clinicaltrials.gov/api/v2/studies").mock(
             return_value=httpx.Response(200, json=payload),
         )
@@ -110,15 +109,14 @@ class TestClinicalTrialsGovClient:
 # PubMed
 # ---------------------------------------------------------------------------
 
+
 class TestPubMedClient:
     """Tests for PubMedClient.search()."""
 
     @respx.mock
     def test_search_returns_articles(self):
         respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi").mock(
-            return_value=httpx.Response(200, json={
-                "esearchresult": {"idlist": ["12345", "67890"]}
-            }),
+            return_value=httpx.Response(200, json={"esearchresult": {"idlist": ["12345", "67890"]}}),
         )
         respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi").mock(
             return_value=httpx.Response(200, text="Abstract content for aging research..."),
@@ -135,9 +133,7 @@ class TestPubMedClient:
     @respx.mock
     def test_search_empty_id_list(self):
         respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi").mock(
-            return_value=httpx.Response(200, json={
-                "esearchresult": {"idlist": []}
-            }),
+            return_value=httpx.Response(200, json={"esearchresult": {"idlist": []}}),
         )
         client = PubMedClient(requests_per_second=0)
         assert client.search("nothing") == []
@@ -153,9 +149,7 @@ class TestPubMedClient:
     @respx.mock
     def test_search_efetch_failure_still_returns_ids(self):
         respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi").mock(
-            return_value=httpx.Response(200, json={
-                "esearchresult": {"idlist": ["11111"]}
-            }),
+            return_value=httpx.Response(200, json={"esearchresult": {"idlist": ["11111"]}}),
         )
         respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi").mock(
             return_value=httpx.Response(500, text="Error"),
@@ -170,9 +164,7 @@ class TestPubMedClient:
     @respx.mock
     def test_search_uses_cache_on_second_call(self):
         esearch_route = respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi").mock(
-            return_value=httpx.Response(200, json={
-                "esearchresult": {"idlist": ["99999"]}
-            }),
+            return_value=httpx.Response(200, json={"esearchresult": {"idlist": ["99999"]}}),
         )
         efetch_route = respx.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi").mock(
             return_value=httpx.Response(200, text="Cached abstract text"),

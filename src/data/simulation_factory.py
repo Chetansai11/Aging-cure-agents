@@ -29,15 +29,22 @@ def create_simulation_from_description(
     payload = description.get("payload")
     if not payload and use_synthetic_payload:
         from ..general_agent.tasks import generate_synthetic_data
+
         spec = {"disease": disease, "phase": description.get("phase", 2), "n": 1}
         result = generate_synthetic_data(spec)
         payloads = result.data.get("payloads", [])
         payload = payloads[0] if payloads else None
     if not payload:
-        payload = {"phase": description.get("phase", 2), "intervention": description.get("intervention", "unknown"), "outcome_measures": ["primary"], "enrollment": 100}
+        payload = {
+            "phase": description.get("phase", 2),
+            "intervention": description.get("intervention", "unknown"),
+            "outcome_measures": ["primary"],
+            "enrollment": 100,
+        }
 
     # Validate payload against schema
     from .schemas import validate_payload_against_schema
+
     issues = validate_payload_against_schema(payload)
     if issues:
         logger.warning("Synthetic payload validation issues: %s; using minimal valid payload", issues)

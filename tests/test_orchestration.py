@@ -1,4 +1,5 @@
 """Tests for orchestration: MessageHub pub/sub, OrchestrationHub routing."""
+
 import os
 import sys
 from pathlib import Path
@@ -29,12 +30,14 @@ class TestMessageHub:
     def test_drain_clears_inbox(self):
         hub = MessageHub()
         for i in range(3):
-            hub.publish(Message(
-                type=MessageType.AGENT_REPORT,
-                source_id=f"sim-{i}",
-                target_id=None,
-                payload={},
-            ))
+            hub.publish(
+                Message(
+                    type=MessageType.AGENT_REPORT,
+                    source_id=f"sim-{i}",
+                    target_id=None,
+                    payload={},
+                )
+            )
         assert hub.get_pending_count() == 3
         hub.drain_inbox()
         assert hub.get_pending_count() == 0
