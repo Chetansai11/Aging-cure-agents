@@ -1,0 +1,45 @@
+# Version control
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.eggs
+dist
+build
+venv
+.venv
+*.whl
+
+# IDE
+.vscode
+.cursor
+.idea
+*.swp
+*.swo
+
+# Testing & CI
+.github
+tests
+.pytest_cache
+.coverage
+htmlcov
+.mypy_cache
+.ruff_cache
+
+# Docs & misc
+*.md
+!README.md
+docs
+*.log
+logs
+data
+helm
+docker-compose.yml
+
+# OS
+.DS_Store
+Thumbs.db

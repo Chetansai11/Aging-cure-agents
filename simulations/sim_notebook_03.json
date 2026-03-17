@@ -1,0 +1,1 @@
+{"id":"sim_notebook_03","type":"retrospective","disease_or_focus":"toxicity","results_known":true,"payload":{"phase":1,"intervention":"Tox21","outcome_measures":["toxicity"],"enrollment":100,"notebook_path":"agents/03_Simulation.ipynb"},"metadata":{"source":"notebook","notebook_file":"03_Simulation.ipynb"}}

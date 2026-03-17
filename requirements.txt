@@ -1,0 +1,51 @@
+# Aging Cure AI Agent System
+# Python 3.10+
+
+# Config & validation
+PyYAML==6.0.2
+pydantic==2.10.6
+pydantic-settings==2.7.1
+
+# LLM & tooling (Gemini / Vertex)
+google-genai==0.7.0
+google-cloud-aiplatform==1.78.0
+httpx==0.28.1
+
+# Resilience
+tenacity==9.0.0
+pybreaker==1.2.0
+
+# Optional: agent framework for graph-based handoff
+langgraph==0.2.74
+
+# Optional: vector store for RAG
+chromadb==0.6.3
+
+# Notebook agents
+nbformat==5.10.4
+# Dependencies used inside client notebooks
+pandas==2.2.3
+matplotlib==3.10.0
+seaborn==0.13.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+
+# Dashboard
+streamlit==1.42.0
+
+# Observability
+prometheus-client==0.21.1
+
+# JSON Schema validation
+jsonschema==4.23.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.3
+pytest-cov==6.0.0
+responses==0.25.6
+respx==0.22.0
+
+# Linting & type checking
+ruff==0.9.7
+mypy==1.15.0

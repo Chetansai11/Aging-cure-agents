@@ -1,0 +1,1099 @@
+{
+  "agent_id": "agent_006",
+  "cure_solutions": [
+    "MODEL TRAINING: Ensemble Approach",
+    "[Notebook cell error: name 'calibrated_model' is not defined]",
+    "[Notebook cell error: name 'best_model' is not defined]",
+    "MODEL TRAINING: XGBoost Classifier",
+    "[Notebook cell error: name 'accuracy' is not defined]",
+    "\u2713 Model trained successfully!",
+    "STEP 6: Model Evaluation",
+    "Accuracy:  0.7669 (76.69%)",
+    "Target Accuracy: ~0.91 (91%)",
+    "Target ROC-AUC: ~0.72",
+    "STEP 7: Training Random Forest Model",
+    "STEP 8: Model Evaluation",
+    "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+    "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+    "MODEL TRAINING: Logistic Regression",
+    "[Notebook cell error: name 'model' is not defined]",
+    "MODEL INTERPRETATION: Feature Importance",
+    "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+    "[Notebook cell error: 'Predicted_HR_Change']"
+  ],
+  "findings": [
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "[Error: No such kernel named python3]\nNo such kernel named python3",
+    "================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Succes",
+    "[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n=========================================",
+    "Notebook executed; no stdout captured.",
+    "[Notebook cell error: No module named 'matplotlib']\n[Notebook cell error: No module named 'matplotlib']\n",
+    "[Notebook cell error: No module named 'matplotlib']\n",
+    "[Notebook cell error: No module named 'matplotlib']\n",
+    "[Notebook cell error: No module named 'matplotlib']\n[Notebook cell error: No module named 'matplotlib']\n",
+    "\u2713 Created synthetic Tox21 dataset\n  Compounds: 8000\n  Assays: 12\n  Features: 24 (binary + continuous scores)\n\n\ud83d\udcc8 Dataset Overview:\n   NR-AR  NR-AR-LBD  NR-ER  NR-ER-LBD  NR-AhR  ...  SR-ARE_score  SR-ATAD5_score  SR-HSE_score  SR-MMP_score  SR-p53_score\n0      0          0      0          0       1  ...      0.576463        0.306541      0.155614           NaN      0.222296\n1      1          1      0          0       0  ...      0.304340        0.603428      0.980726      0.170474      0.401659\n2",
+    "\n\ud83d\udcca STEP 1: Loading Data...\n[Notebook cell error: [Errno 2] No such file or directory: 'Phase_I_Trial_Data.csv']\n\n================================================================================\nSTEP 2: Data Blinding for Privacy\n================================================================================\n[Notebook cell error: name 'data' is not defined]\n\n================================================================================\nSTEP 3: Data Preprocessing\n================================",
+    "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n======================",
+    "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n======================",
+    "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n======================",
+    "[Notebook cell error: [Errno 2] No such file or directory: 'Phase_I_Trial_Data.csv']\n\n================================================================================\nSTEP 2: Data Blinding for Privacy\n================================================================================\n[Notebook cell error: name 'data' is not defined]\n\n================================================================================\nSTEP 3: Data Preprocessing\n===========================================================",
+    "[Notebook cell error: No module named 'seaborn']\n================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT",
+    "Notebook executed; no stdout captured.",
+    "================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n============================",
+    "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: ",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================",
+    "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+    "Notebook executed; no stdout captured.",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: ",
+    "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n=======================================================================",
+    "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+    "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+    "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================",
+    "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n"
+  ],
+  "improvements": [
+    "FEATURE DEFINITION: Trial Design Parameters Only",
+    "[Notebook cell error: name 'continuous_features' is not defined]",
+    "FEATURE SELECTION: Design Parameters Only",
+    "Features: 24 (binary + continuous scores)",
+    "\u2713 Features: 20 cross-assay signals",
+    "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+    "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+    "FEATURE DEFINITION: Baseline Characteristics Only",
+    "FEATURE SCALING (Continuous Features Only)"
+  ],
+  "new_ideas": [
+    "FEATURE DEFINITION: Trial Design Parameters Only",
+    "[Notebook cell error: name 'continuous_features' is not defined]",
+    "FEATURE SELECTION: Design Parameters Only",
+    "Features: 24 (binary + continuous scores)",
+    "\u2713 Features: 20 cross-assay signals",
+    "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+    "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+    "FEATURE DEFINITION: Baseline Characteristics Only",
+    "FEATURE SCALING (Continuous Features Only)"
+  ],
+  "reports": [
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T11:52:52.306671"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T11:53:22.345629"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T11:53:52.429116"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T11:57:38.902463"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T11:58:19.547804"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T12:17:57.791083"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T12:18:51.184600"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T13:19:13.146280"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T13:19:43.261216"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:25:43.378919"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Error: No such kernel named python3]\nNo such kernel named python3",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": false
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:26:18.926376"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "MODEL TRAINING: XGBoost Classifier",
+        "[Notebook cell error: name 'accuracy' is not defined]"
+      ],
+      "findings": "================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'CalibratedClassifierCV' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n\n================================================================================\nDEFINING TARGET: Trial Success (Design-Only Approach)\n================================================================================\nStatus column not found, using synthesized target\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE SELECTION: Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nDATA PREPARATION: Blinded Train/Test Split\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL TRAINING: XGBoost Classifier\n================================================================================\n[Notebook cell error: name 'XGBClassifier' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'pipeline' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'categorical_features' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'accuracy' is not defined]\n",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "FEATURE SELECTION: Design Parameters Only"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "FEATURE SELECTION: Design Parameters Only"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:28:30.788819"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]"
+      ],
+      "findings": "[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'CalibratedClassifierCV' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'plt' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:29:00.831743"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "Notebook executed; no stdout captured.",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:29:30.863052"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: No module named 'matplotlib']\n[Notebook cell error: No module named 'matplotlib']\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:30:00.891469"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: No module named 'matplotlib']\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:30:30.920839"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: No module named 'matplotlib']\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:31:00.949892"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: No module named 'matplotlib']\n[Notebook cell error: No module named 'matplotlib']\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:31:30.977958"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "\u2713 Model trained successfully!",
+        "STEP 6: Model Evaluation",
+        "Accuracy:  0.7669 (76.69%)",
+        "Target Accuracy: ~0.91 (91%)",
+        "Target ROC-AUC: ~0.72"
+      ],
+      "findings": "\u2713 Created synthetic Tox21 dataset\n  Compounds: 8000\n  Assays: 12\n  Features: 24 (binary + continuous scores)\n\n\ud83d\udcc8 Dataset Overview:\n   NR-AR  NR-AR-LBD  NR-ER  NR-ER-LBD  NR-AhR  ...  SR-ARE_score  SR-ATAD5_score  SR-HSE_score  SR-MMP_score  SR-p53_score\n0      0          0      0          0       1  ...      0.576463        0.306541      0.155614           NaN      0.222296\n1      1          1      0          0       0  ...      0.304340        0.603428      0.980726      0.170474      0.401659\n2      0          0      0          0       1  ...      0.000000        0.000000      0.492530      0.341066      0.059061\n3      0          0      0          0       0  ...      0.070866             NaN      0.328623      0.130567           NaN\n4      0          1      1          1       1  ...      0.117119        0.114620      0.229988      0.000000      0.499356\n\n[5 rows x 24 columns]\n\nShape: (8000, 24)\n\n================================================================================\nSTEP 2: Data Exploration\n================================================================================\n\n\ud83c\udfaf Target Variable (NR-AR Activation):\n  Inactive (0): 6586 (82.3%)\n  Active (1): 1414 (17.7%)\n\n\ud83d\udcca Assay Activation Rates:\n  NR-AR: 17.7% active\n  NR-AR-LBD: 24.1% active\n  NR-AhR: 16.7% active\n  NR-Aromatase: 11.2% active\n  NR-ER: 18.3% active\n  NR-ER-LBD: 20.9% active\n  NR-PPAR-gamma: 20.0% active\n  SR-ARE: 11.5% active\n  SR-ATAD5: 15.0% active\n  SR-HSE: 13.5% active\n  SR-MMP: 16.2% active\n  SR-p53: 16.7% active\n\n\ud83d\udd0d Missing Data:\nNR-AR_score            420\nNR-AR-LBD_score        384\nNR-AhR_score           398\nNR-Aromatase_score     412\nNR-ER_score            381\nNR-ER-LBD_score        365\nNR-PPAR-gamma_score    409\nSR-ARE_score           403\nSR-ATAD5_score         398\nSR-HSE_score           411\nSR-MMP_score           394\nSR-p53_score           450\ndtype: int64\n\n================================================================================\nSTEP 3: Feature Engineering\n================================================================================\n\n\u2713 Target: NR-AR (Nuclear Receptor - Androgen Receptor)\n\u2713 Features: 20 cross-assay signals\n\nFeature list:\n  1. NR-ER\n  2. NR-ER-LBD\n  3. NR-AhR\n  4. NR-Aromatase\n  5. NR-PPAR-gamma\n  6. SR-ARE\n  7. SR-ATAD5\n  8. SR-HSE\n  9. SR-MMP\n  10. SR-p53\n  ... and 10 more\n\n\u2713 Missing values imputed with mean\n\u2713 Features standardized\n\n================================================================================\nSTEP 4: Train/Test Split\n================================================================================\n\u2713 Training set: 6400 compounds (80%)\n\u2713 Test set: 1600 compounds (20%)\n\nClass distribution (train):\n  Inactive: 5269 (82.3%)\n  Active: 1131 (17.7%)\n\n================================================================================\nSTEP 5: Training Random Forest Classifier\n================================================================================\nTraining Random Forest...\n  Trees: 200\n  Max depth: 10\n  Class weight: balanced\n\n\u2713 Model trained successfully!\n\n================================================================================\nSTEP 6: Model Evaluation\n================================================================================\n\n\ud83d\udcca PERFORMANCE METRICS:\n  Accuracy:  0.7669 (76.69%)\n  Precision: 0.3093\n  Recall:    0.2580\n  F1-Score:  0.2813\n  ROC-AUC:   0.5746\n\n\ud83c\udfaf TARGET vs ACHIEVED:\n  Target Accuracy: ~0.91 (91%)\n  Achieved: 0.7669 (76.7%)\n  Target ROC-AUC: ~0.72\n  Achieved: 0.5746\n  \u26a0 Performance below targets (expected with synthetic data)\n\n\ud83d\udccb Confusion Matrix:\n                 Predicted\n                 Neg    Pos\n  Actual Neg    1154    163\n  Actual Pos     210     73\n\n\ud83d\udcc8 Detailed Classification Report:\n              precision    recall  f1-score   support\n\n    Inactive      0.846     0.876     0.861      1317\n      Active      0.309     0.258     0.281       283\n\n    accuracy                          0.767      1600\n   macro avg      0.578     0.567     0.571      1600\nweighted avg      0.751     0.767     0.758      1600\n\n\n================================================================================\nSTEP 7: Feature Importance - Which Assays Predict NR-AR?\n================================================================================\n[Notebook cell error: Can't set icon; window has no wrapper.]\n[Notebook cell error: Can't set icon; window has no wrapper.]\n[Notebook cell error: Can't set icon; window has no wrapper.]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [
+        "Features: 24 (binary + continuous scores)",
+        "\u2713 Features: 20 cross-assay signals",
+        "STEP 7: Feature Importance - Which Assays Predict NR-AR?"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "Features: 24 (binary + continuous scores)",
+        "\u2713 Features: 20 cross-assay signals",
+        "STEP 7: Feature Importance - Which Assays Predict NR-AR?"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:34:33.191509"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "STEP 7: Training Random Forest Model",
+        "STEP 8: Model Evaluation",
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression"
+      ],
+      "findings": "\n\ud83d\udcca STEP 1: Loading Data...\n[Notebook cell error: [Errno 2] No such file or directory: 'Phase_I_Trial_Data.csv']\n\n================================================================================\nSTEP 2: Data Blinding for Privacy\n================================================================================\n[Notebook cell error: name 'data' is not defined]\n\n================================================================================\nSTEP 3: Data Preprocessing\n================================================================================\n[Notebook cell error: name 'data_blinded' is not defined]\n\n================================================================================\nSTEP 4: Imputing Missing Values\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nSTEP 5: Feature Scaling\n================================================================================\n[Notebook cell error: name 'X_imputed' is not defined]\n\n================================================================================\nSTEP 6: Train/Test Split\n================================================================================\n[Notebook cell error: name 'X_scaled' is not defined]\n\n================================================================================\nSTEP 7: Training Random Forest Model\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nSTEP 8: Model Evaluation\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSTEP 9: Feature Importance\n================================================================================\n[Notebook cell error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 10: Virtual Patient Dose-Response Simulation\n================================================================================\n\n\ud83d\udd2e Simulating 10 virtual patients across dose range...\n[Notebook cell error: This StandardScaler instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 11: Generating Dose-Response Visualization\n================================================================================\n[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'StandardScaler' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'StratifiedKFold' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'model' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: No module named 'seaborn']\n================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n===============================================================================",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:35:03.733901"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "[Notebook cell error: name 'model' is not defined]",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'StandardScaler' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'StratifiedKFold' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'model' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:35:34.120718"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "[Notebook cell error: name 'model' is not defined]",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'StandardScaler' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'StratifiedKFold' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'model' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:36:04.577782"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "[Notebook cell error: name 'model' is not defined]",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'StandardScaler' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'StratifiedKFold' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'model' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:36:35.024431"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "STEP 7: Training Random Forest Model",
+        "STEP 8: Model Evaluation"
+      ],
+      "findings": "[Notebook cell error: [Errno 2] No such file or directory: 'Phase_I_Trial_Data.csv']\n\n================================================================================\nSTEP 2: Data Blinding for Privacy\n================================================================================\n[Notebook cell error: name 'data' is not defined]\n\n================================================================================\nSTEP 3: Data Preprocessing\n================================================================================\n[Notebook cell error: name 'data_blinded' is not defined]\n\n================================================================================\nSTEP 4: Imputing Missing Values\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nSTEP 5: Feature Scaling\n================================================================================\n[Notebook cell error: name 'X_imputed' is not defined]\n\n================================================================================\nSTEP 6: Train/Test Split\n================================================================================\n[Notebook cell error: name 'X_scaled' is not defined]\n\n================================================================================\nSTEP 7: Training Random Forest Model\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nSTEP 8: Model Evaluation\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSTEP 9: Feature Importance\n================================================================================\n[Notebook cell error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 10: Virtual Patient Dose-Response Simulation\n================================================================================\n\n\ud83d\udd2e Simulating 10 virtual patients across dose range...\n[Notebook cell error: This StandardScaler instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 11: Generating Dose-Response Visualization\n================================================================================\n[Notebook cell error: name 'roc_curve' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:37:05.633486"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION"
+      ],
+      "findings": "[Notebook cell error: No module named 'seaborn']\n================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'CalibratedClassifierCV' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'calibration_curve' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: No module named 'seaborn']\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'train_test_split' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'StandardScaler' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\n[Notebook cell error: name 'LogisticRegression' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'StratifiedKFold' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'model' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:37:36.088599"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "Notebook executed; no stdout captured.",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:38:06.637609"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "STEP 7: Training Random Forest Model"
+      ],
+      "findings": "================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n\n================================================================================\nSTEP 5: Feature Scaling\n================================================================================\n[Notebook cell error: name 'X_imputed' is not defined]\n\n================================================================================\nSTEP 6: Train/Test Split\n================================================================================\n[Notebook cell error: name 'X_scaled' is not defined]\n\n================================================================================\nSTEP 7: Training Random Forest Model\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nSTEP 8: Model Evaluation\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSTEP 9: Feature Importance\n================================================================================\n[Notebook cell error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 10: Virtual Patient Dose-Response Simulation\n================================================================================\n\n\ud83d\udd2e Simulating 10 virtual patients across dose range...\n[Notebook cell error: This StandardScaler instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.]\n\n================================================================================\nSTEP 11: Generating Dose-Response Visualization\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n====================================================================",
+      "improvements": [
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:45:41.490912"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]"
+      ],
+      "findings": "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:46:11.921042"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance",
+        "[Notebook cell error: 'Predicted_HR_Change']"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: 'Predicted_HR_Change']\n\n================================================================================\n\u2705 ANALYSIS COMPLETE!\n================================================================================\n\n\ud83d\udcc1 Files Created:\n   1. phase1_trial_blinded.csv - Anonymized participant data\n   2. virtual_patients_dose_response.csv - Dose predictions\n   3. dose_response_curve.png - Visualization\n\n\ud83d\udd0d Key Findings:\n[Notebook cell error: name 'mae' is not defined]\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:46:42.218971"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:47:12.570886"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:47:42.903262"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]"
+      ],
+      "findings": "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:48:13.277373"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:48:43.758777"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "Notebook executed; no stdout captured.",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:49:14.139861"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance",
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:49:44.516106"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]"
+      ],
+      "findings": "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:50:14.971321"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:50:45.307677"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]"
+      ],
+      "findings": "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:51:15.774122"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "MODEL TRAINING: Logistic Regression",
+        "MODEL INTERPRETATION: Feature Importance"
+      ],
+      "findings": "================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+        "FEATURE DEFINITION: Baseline Characteristics Only",
+        "FEATURE SCALING (Continuous Features Only)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:51:46.221256"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:52:16.597350"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:52:47.187566"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [
+        "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+        "MODEL TRAINING: Ensemble Approach",
+        "[Notebook cell error: name 'best_model' is not defined]",
+        "[Notebook cell error: name 'calibrated_model' is not defined]",
+        "[Notebook cell error: name 'best_model' is not defined]"
+      ],
+      "findings": "================================================================================\nCOVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION\n================================================================================\n\nLoading clinical trials dataset...\n[Notebook cell error: [Errno 2] No such file or directory: 'clinical_trials.csv']\n\n================================================================================\nADAPTING TO COVID-19 TRIAL CONTEXT\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Trial Design Parameters Only\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: Trial Success\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X_encoded' is not defined]\n\n================================================================================\nFEATURE SCALING\n================================================================================\n[Notebook cell error: name 'continuous_features' is not defined]\n\n================================================================================\nMODEL TRAINING: Ensemble Approach\n================================================================================\n\nTraining Logistic Regression...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROBABILITY CALIBRATION\n================================================================================\nCalibrating probabilities using Platt scaling...\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'calibrated_model' is not defined]\n\n================================================================================\nCALIBRATION QUALITY CHECK\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nFEATURE IMPORTANCE ANALYSIS\n================================================================================\n[Notebook cell error: name 'best_model' is not defined]\n\n================================================================================\nTRIAL SUCCESS PROBABILITY ESTIMATION\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n================================================================================\nSAVING RESULTS\n================================================================================\n================================================================================\nBELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION\n================================================================================\n[Notebook cell error: [Errno 2] No such file or directory: 'Bells_Palsy_Clinical_Trial.csv']\n\n================================================================================\nTREATMENT GROUP DISTRIBUTION\n================================================================================\n\nTreatment groups:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nOUTCOME ANALYSIS (Understanding Only - Not Using as Features)\n================================================================================\n\n9-Month Recovery Rates by Treatment Group:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nFEATURE DEFINITION: Baseline Characteristics Only\n================================================================================\n\nUsing 6 baseline features:\n  1. Sex\n  2. Age\n  3. Baseline Score on House\u2013Brackmann scale\n  4. Time between onset of symptoms and start of treatment\n  5. Received Prednisolone\n  6. Received Acyclovir\n\n================================================================================\nFEATURE ENGINEERING\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTARGET VARIABLE: 9-Month Full Recovery\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nTRAIN/TEST SPLIT (Stratified)\n================================================================================\n[Notebook cell error: name 'X' is not defined]\n\n================================================================================\nFEATURE SCALING (Continuous Features Only)\n================================================================================\n[Notebook cell error: name 'X_train' is not defined]\n\n================================================================================\nMODEL TRAINING: Logistic Regression\n================================================================================\nTraining model...\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nCROSS-VALIDATION (Training Data Only)\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nBLINDED TEST SET EVALUATION\n================================================================================\n[Notebook cell error: name 'X_test_scaled' is not defined]\n\n================================================================================\nTREATMENT EFFECT ANALYSIS\n================================================================================\n\nActual Recovery Rates by Treatment (Full Dataset):\n\nPrednisolone Effect:\n[Notebook cell error: name 'df' is not defined]\n\n================================================================================\nMODEL INTERPRETATION: Feature Importance\n================================================================================\n[Notebook cell error: name 'X_train_scaled' is not defined]\n\n================================================================================\nPROGNOSTIC STRATIFICATION\n================================================================================\n[Notebook cell error: name 'y_pred_proba' is not defined]\n\n================================================================================\nCALIBRATION ANALYSIS\n================================================================================\n[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nCREATING VISUALIZATIONS\n================================================================================\n[Notebook cell error: name 'X_test' is not defined]\n\n===================================================================",
+      "improvements": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "new_data_found": [],
+      "new_ideas": [
+        "FEATURE DEFINITION: Trial Design Parameters Only",
+        "[Notebook cell error: name 'continuous_features' is not defined]",
+        "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)"
+      ],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:53:17.611131"
+    },
+    {
+      "agent_id": "agent_006",
+      "cure_solutions": [],
+      "findings": "[Notebook cell error: name 'y_test' is not defined]\n\n================================================================================\nSIMULATION COMPLETE\n================================================================================\n[Notebook cell error: name 'df' is not defined]\n",
+      "improvements": [],
+      "new_data_found": [],
+      "new_ideas": [],
+      "raw": {
+        "disease": "bells_palsy",
+        "notebook": "06_Simulation.ipynb",
+        "results_known": true,
+        "success": true
+      },
+      "simulation_id": "sim_notebook_06",
+      "task": "notebook_run",
+      "timestamp": "2026-02-16T14:53:48.037260"
+    }
+  ]
+}

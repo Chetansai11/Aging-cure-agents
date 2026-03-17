@@ -1,0 +1,1 @@
+{"id":"sim_notebook_05","type":"retrospective","disease_or_focus":"cardiovascular","results_known":true,"payload":{"phase":2,"intervention":"Framingham CHD","outcome_measures":["TenYearCHD"],"enrollment":4240,"notebook_path":"agents/05_Simulation.ipynb"},"metadata":{"source":"notebook","notebook_file":"05_Simulation.ipynb"}}

@@ -1,0 +1,3620 @@
+{
+  "cures": [
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "[Notebook cell error: name 'model' is not defined]",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 23
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FRAMINGHAM CARDIOVASCULAR RISK SIMULATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL PIPELINE CONSTRUCTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: Ensemble Approach",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'best_model' is not defined]",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'calibrated_model' is not defined]",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'best_model' is not defined]",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FRAMINGHAM CARDIOVASCULAR RISK SIMULATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL PIPELINE CONSTRUCTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL INTERPRETATION: Feature Importance",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BLINDED CLINICAL TRIAL OUTCOME PREDICTION - SIMULATION 7",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FRAMINGHAM CARDIOVASCULAR RISK SIMULATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL PIPELINE CONSTRUCTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "BELL'S PALSY TREATMENT OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.95,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL INTERPRETATION: Feature Importance",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "COVID-19 CLINICAL TRIAL SUCCESS PROBABILITY PREDICTION",
+      "meta": {
+        "reports": 25
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 20
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL TRAINING: Logistic Regression",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.9,
+      "intervention": "MODEL INTERPRETATION",
+      "meta": {
+        "reports": 18
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "TASK 3: TOXICITY PREDICTION - Tox21 Dataset",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "\u2713 Model trained successfully!",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 6: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Accuracy:  0.7700 (77.00%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Target Accuracy: ~0.91 (91%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: 'Predicted_HR_Change']",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "2. virtual_patients_dose_response.csv - Dose predictions",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "TASK 3: TOXICITY PREDICTION - Tox21 Dataset",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "\u2713 Model trained successfully!",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 6: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Accuracy:  0.7700 (77.00%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Target Accuracy: ~0.91 (91%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: 'Predicted_HR_Change']",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "2. virtual_patients_dose_response.csv - Dose predictions",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "TASK 3: TOXICITY PREDICTION - Tox21 Dataset",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "\u2713 Model trained successfully!",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 6: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Accuracy:  0.7700 (77.00%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Target Accuracy: ~0.91 (91%)",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 7: Training Random Forest Model",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "STEP 8: Model Evaluation",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: 'Predicted_HR_Change']",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "2. virtual_patients_dose_response.csv - Dose predictions",
+      "meta": {
+        "reports": 14
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "CLINICAL TRIAL OUTCOME PREDICTION - BLINDED SIMULATION",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "MODEL TRAINING: XGBoost Classifier",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "[Notebook cell error: name 'accuracy' is not defined]",
+      "meta": {
+        "reports": 13
+      },
+      "source": "general_aggregate"
+    }
+  ],
+  "ideas": [
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Trial Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'continuous_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=9996 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Baseline Characteristics Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SCALING (Continuous Features Only)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Trial Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'continuous_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=11357 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Trial Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'continuous_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=9204 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Trial Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=8778 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Trial Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=8759 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: True Framingham Risk Factors Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "OUTCOME ANALYSIS (Understanding Only - Not Using as Features)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE DEFINITION: Baseline Characteristics Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SCALING (Continuous Features Only)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3625 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3594 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3667 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4593 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4255 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3999 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4411 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4073 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3813 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3820 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4073 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3213 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4073 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4411 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3485 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4411 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3485 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4411 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3486 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3823 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4411 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3463 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3823 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=2669 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=6529 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4653 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4285 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4035 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4471 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4103 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3883 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4103 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=957 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=5415 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=3667 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Features: 24 (binary + continuous scores)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "\u2713 Features: 20 cross-assay signals",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "STEP 7: Feature Importance - Which Assays Predict NR-AR?",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "FEATURE SELECTION: Design Parameters Only",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[Notebook cell error: name 'categorical_features' is not defined]",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=4593 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1941 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=2461 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1941 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1205 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1941 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1941 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[MOCK] Response to prompt length=1573 system=True",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "Mock idea (no LLM)",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    }
+  ],
+  "simulations_index": [],
+  "trends": []
+}

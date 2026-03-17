@@ -1,0 +1,1 @@
+{"id":"sim_notebook_09","type":"retrospective","disease_or_focus":"covid19","results_known":true,"payload":{"phase":2,"intervention":"COVID-19 adverse events","outcome_measures":["adverse_event_risk"],"enrollment":500,"notebook_path":"agents/09_Simulation.ipynb"},"metadata":{"source":"notebook","notebook_file":"09_Simulation.ipynb"}}

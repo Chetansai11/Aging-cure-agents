@@ -1,0 +1,1 @@
+{"id":"sim_notebook_01","type":"retrospective","disease_or_focus":"mortality","results_known":true,"payload":{"phase":1,"intervention":"MIMIC-III mortality","outcome_measures":["mortality"],"enrollment":100,"notebook_path":"agents/01_Simulations.ipynb"},"metadata":{"source":"notebook","notebook_file":"01_Simulations.ipynb"}}

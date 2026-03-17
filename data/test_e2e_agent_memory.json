@@ -1,0 +1,968 @@
+{
+  "agent_id": "e2e_agent_001",
+  "cure_solutions": [],
+  "findings": [
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+    "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []"
+  ],
+  "improvements": [
+    "LLM unavailable \u2013 no suggestions this cycle"
+  ],
+  "new_ideas": [],
+  "reports": [
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Hypertension",
+            "Aging",
+            "Sedentary Lifestyle"
+          ],
+          "nct_id": "NCT03295734",
+          "source": "ClinicalTrials.gov",
+          "title": "ACES - ACE Inhibitors Combined With Exercise for Seniors With Hypertension"
+        },
+        {
+          "conditions": [
+            "Risk Factor, Cardiovascular",
+            "Cognitive Decline"
+          ],
+          "nct_id": "NCT03925844",
+          "source": "ClinicalTrials.gov",
+          "title": "Cardiovascular Risk in People Older Than 55 Years and Cognitive Performance at 5 Years"
+        },
+        {
+          "conditions": [
+            "Fall",
+            "Healthy Aging"
+          ],
+          "nct_id": "NCT06519864",
+          "source": "ClinicalTrials.gov",
+          "title": "Validity and Reliability of a Depth Camera-based Automated Physical Function and Fall Risk Assessments"
+        },
+        {
+          "conditions": [
+            "Muscle Fatigue Caused by Repetitive Muscle Exercise"
+          ],
+          "nct_id": "NCT07410299",
+          "source": "ClinicalTrials.gov",
+          "title": "The Perceived Point of Muscular Discomfort vs the Point of Failure in the Ageing Population- a Pilot Study"
+        },
+        {
+          "conditions": [
+            "Working Memory",
+            "Inhibitory Control",
+            "Mild Cognitive Impairment (MCI)",
+            "Aging"
+          ],
+          "nct_id": "NCT06918704",
+          "source": "ClinicalTrials.gov",
+          "title": "BID WM Digital Intervention in Aging"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "1. Alzheimers Dement. 2026 Mar;22(3):e71212. doi: 10.1002/alz.71212.\n\nAltered locus coeruleus links to atrophy and hypometabolism in individuals with \nhigh Alzheimer's disease biomarkers.\n\nFoyard E(1), Blanchard T(1), Landeau B(1), Chauveau L(1), Naveau M(2), Poisnel \nG(1), Bui E(1), Chetelat G(1), ",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        },
+        {
+          "pmid": "41771397",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41771397"
+        },
+        {
+          "pmid": "41769692",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41769692"
+        },
+        {
+          "pmid": "41768937",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41768937"
+        },
+        {
+          "pmid": "41767895",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41767895"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-03T16:56:11.718452+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Hypertension",
+            "Aging",
+            "Sedentary Lifestyle"
+          ],
+          "nct_id": "NCT03295734",
+          "source": "ClinicalTrials.gov",
+          "title": "ACES - ACE Inhibitors Combined With Exercise for Seniors With Hypertension"
+        },
+        {
+          "conditions": [
+            "Risk Factor, Cardiovascular",
+            "Cognitive Decline"
+          ],
+          "nct_id": "NCT03925844",
+          "source": "ClinicalTrials.gov",
+          "title": "Cardiovascular Risk in People Older Than 55 Years and Cognitive Performance at 5 Years"
+        },
+        {
+          "conditions": [
+            "Fall",
+            "Healthy Aging"
+          ],
+          "nct_id": "NCT06519864",
+          "source": "ClinicalTrials.gov",
+          "title": "Validity and Reliability of a Depth Camera-based Automated Physical Function and Fall Risk Assessments"
+        },
+        {
+          "conditions": [
+            "Muscle Fatigue Caused by Repetitive Muscle Exercise"
+          ],
+          "nct_id": "NCT07410299",
+          "source": "ClinicalTrials.gov",
+          "title": "The Perceived Point of Muscular Discomfort vs the Point of Failure in the Ageing Population- a Pilot Study"
+        },
+        {
+          "conditions": [
+            "Working Memory",
+            "Inhibitory Control",
+            "Mild Cognitive Impairment (MCI)",
+            "Aging"
+          ],
+          "nct_id": "NCT06918704",
+          "source": "ClinicalTrials.gov",
+          "title": "BID WM Digital Intervention in Aging"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "1. Alzheimers Dement. 2026 Mar;22(3):e71212. doi: 10.1002/alz.71212.\n\nAltered locus coeruleus links to atrophy and hypometabolism in individuals with \nhigh Alzheimer's disease biomarkers.\n\nFoyard E(1), Blanchard T(1), Landeau B(1), Chauveau L(1), Naveau M(2), Poisnel \nG(1), Bui E(1), Chetelat G(1), ",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        },
+        {
+          "pmid": "41771397",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41771397"
+        },
+        {
+          "pmid": "41769692",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41769692"
+        },
+        {
+          "pmid": "41768937",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41768937"
+        },
+        {
+          "pmid": "41767895",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41767895"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-03T16:56:13.302121+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Hypertension",
+            "Aging",
+            "Sedentary Lifestyle"
+          ],
+          "nct_id": "NCT03295734",
+          "source": "ClinicalTrials.gov",
+          "title": "ACES - ACE Inhibitors Combined With Exercise for Seniors With Hypertension"
+        },
+        {
+          "conditions": [
+            "Risk Factor, Cardiovascular",
+            "Cognitive Decline"
+          ],
+          "nct_id": "NCT03925844",
+          "source": "ClinicalTrials.gov",
+          "title": "Cardiovascular Risk in People Older Than 55 Years and Cognitive Performance at 5 Years"
+        },
+        {
+          "conditions": [
+            "Fall",
+            "Healthy Aging"
+          ],
+          "nct_id": "NCT06519864",
+          "source": "ClinicalTrials.gov",
+          "title": "Validity and Reliability of a Depth Camera-based Automated Physical Function and Fall Risk Assessments"
+        },
+        {
+          "conditions": [
+            "Muscle Fatigue Caused by Repetitive Muscle Exercise"
+          ],
+          "nct_id": "NCT07410299",
+          "source": "ClinicalTrials.gov",
+          "title": "The Perceived Point of Muscular Discomfort vs the Point of Failure in the Ageing Population- a Pilot Study"
+        },
+        {
+          "conditions": [
+            "Working Memory",
+            "Inhibitory Control",
+            "Mild Cognitive Impairment (MCI)",
+            "Aging"
+          ],
+          "nct_id": "NCT06918704",
+          "source": "ClinicalTrials.gov",
+          "title": "BID WM Digital Intervention in Aging"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "1. Alzheimers Dement. 2026 Mar;22(3):e71212. doi: 10.1002/alz.71212.\n\nAltered locus coeruleus links to atrophy and hypometabolism in individuals with \nhigh Alzheimer's disease biomarkers.\n\nFoyard E(1), Blanchard T(1), Landeau B(1), Chauveau L(1), Naveau M(2), Poisnel \nG(1), Bui E(1), Chetelat G(1), ",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        },
+        {
+          "pmid": "41771397",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41771397"
+        },
+        {
+          "pmid": "41769692",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41769692"
+        },
+        {
+          "pmid": "41768937",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41768937"
+        },
+        {
+          "pmid": "41767895",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41767895"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-03T16:56:15.335537+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Hypertension",
+            "Aging",
+            "Sedentary Lifestyle"
+          ],
+          "nct_id": "NCT03295734",
+          "source": "ClinicalTrials.gov",
+          "title": "ACES - ACE Inhibitors Combined With Exercise for Seniors With Hypertension"
+        },
+        {
+          "conditions": [
+            "Risk Factor, Cardiovascular",
+            "Cognitive Decline"
+          ],
+          "nct_id": "NCT03925844",
+          "source": "ClinicalTrials.gov",
+          "title": "Cardiovascular Risk in People Older Than 55 Years and Cognitive Performance at 5 Years"
+        },
+        {
+          "conditions": [
+            "Fall",
+            "Healthy Aging"
+          ],
+          "nct_id": "NCT06519864",
+          "source": "ClinicalTrials.gov",
+          "title": "Validity and Reliability of a Depth Camera-based Automated Physical Function and Fall Risk Assessments"
+        },
+        {
+          "conditions": [
+            "Muscle Fatigue Caused by Repetitive Muscle Exercise"
+          ],
+          "nct_id": "NCT07410299",
+          "source": "ClinicalTrials.gov",
+          "title": "The Perceived Point of Muscular Discomfort vs the Point of Failure in the Ageing Population- a Pilot Study"
+        },
+        {
+          "conditions": [
+            "Working Memory",
+            "Inhibitory Control",
+            "Mild Cognitive Impairment (MCI)",
+            "Aging"
+          ],
+          "nct_id": "NCT06918704",
+          "source": "ClinicalTrials.gov",
+          "title": "BID WM Digital Intervention in Aging"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "1. Alzheimers Dement. 2026 Mar;22(3):e71212. doi: 10.1002/alz.71212.\n\nAltered locus coeruleus links to atrophy and hypometabolism in individuals with \nhigh Alzheimer's disease biomarkers.\n\nFoyard E(1), Blanchard T(1), Landeau B(1), Chauveau L(1), Naveau M(2), Poisnel \nG(1), Bui E(1), Chetelat G(1), ",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        },
+        {
+          "pmid": "41771397",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41771397"
+        },
+        {
+          "pmid": "41769692",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41769692"
+        },
+        {
+          "pmid": "41768937",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41768937"
+        },
+        {
+          "pmid": "41767895",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41767895"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-03T16:56:17.203235+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-04T20:19:48.249851+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-04T20:27:00.224784+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-04T20:27:01.827502+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-04T20:27:57.858317+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-04T20:32:40.913655+00:00"
+    },
+    {
+      "agent_id": "e2e_agent_001",
+      "cure_solutions": [],
+      "error_traceback": null,
+      "findings": "Validation: ISSUES. Issues: ['LLM response was unparseable; defaulting to valid'] | Improvements: ['LLM unavailable \u2013 no suggestions this cycle'] | Found 10 biomedical + 0 web for aging | Cure hypotheses: [] | New ideas: []",
+      "improvements": [
+        "LLM unavailable \u2013 no suggestions this cycle"
+      ],
+      "new_data_found": [
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT02401893",
+          "source": "ClinicalTrials.gov",
+          "title": "Factors Associated With Maintenance of Antibody Responses to Influenza Vaccine in Older, Community-Dwelling Adults"
+        },
+        {
+          "conditions": [
+            "Infertility",
+            "Ovarian Aging",
+            "Diminished Ovarian Reserve (DOR)",
+            "Predicted Poor-responders"
+          ],
+          "nct_id": "NCT01572025",
+          "source": "ClinicalTrials.gov",
+          "title": "Dehydroepiandrosterone (DHEA) Intervention To Treat Ovarian Aging"
+        },
+        {
+          "conditions": [
+            "Healthy"
+          ],
+          "nct_id": "NCT07195318",
+          "source": "ClinicalTrials.gov",
+          "title": "Fisetin Supplementation for Healthy Aging"
+        },
+        {
+          "conditions": [
+            "Skin Condition"
+          ],
+          "nct_id": "NCT04237818",
+          "source": "ClinicalTrials.gov",
+          "title": "The Evaluation of Chenopodium Formosanum and Fagopyrum Esculentum Extract on Anti-aging Effect"
+        },
+        {
+          "conditions": [
+            "Aging"
+          ],
+          "nct_id": "NCT05722860",
+          "source": "ClinicalTrials.gov",
+          "title": "L-Citrulline and Endothelial Function"
+        },
+        {
+          "pmid": "41778327",
+          "snippet": "1. Hypertension. 2026 Mar 4. doi: 10.1161/HYPERTENSIONAHA.125.26084. Online ahead\n of print.\n\nInterplay of Age and Sex With Clinic and Ambulatory Blood Pressure and \nMortality.\n\nB\u00f6hm M(1), de la Sierra A(2), Schwantke I(1), Haring B(1), Vinyoles E(3), \nGorostidi M(4), Segura J(5), Williams B(6), Sta",
+          "source": "PubMed",
+          "title": "PubMed 41778327"
+        },
+        {
+          "pmid": "41776515",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41776515"
+        },
+        {
+          "pmid": "41775956",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41775956"
+        },
+        {
+          "pmid": "41774497",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41774497"
+        },
+        {
+          "pmid": "41772375",
+          "snippet": "",
+          "source": "PubMed",
+          "title": "PubMed 41772375"
+        }
+      ],
+      "new_ideas": [],
+      "raw": {
+        "disease": "aging",
+        "results_known": true
+      },
+      "simulation_id": "e2e_sim_001",
+      "status": "success",
+      "task": "full_cycle",
+      "timestamp": "2026-03-05T00:40:08.886231+00:00"
+    }
+  ]
+}

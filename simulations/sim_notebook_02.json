@@ -1,0 +1,1 @@
+{"id":"sim_notebook_02","type":"retrospective","disease_or_focus":"clinical_trials","results_known":true,"payload":{"phase":2,"intervention":"trial outcome prediction","outcome_measures":["success"],"enrollment":500,"notebook_path":"agents/02_Simulation.ipynb"},"metadata":{"source":"notebook","notebook_file":"02_Simulation.ipynb"}}
